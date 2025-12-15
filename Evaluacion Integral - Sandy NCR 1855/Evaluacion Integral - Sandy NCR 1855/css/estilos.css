@@ -1,0 +1,25 @@
+body{font-family:Arial, sans-serif;}
+.icon{font-size:50px;color:#e83e8c;}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body .btn {
+    margin-top: auto; 
+}
+
+.contact-img {
+  width: 100%;
+  height: 200px;       
+  object-fit: cover;  
+}
+
+
+

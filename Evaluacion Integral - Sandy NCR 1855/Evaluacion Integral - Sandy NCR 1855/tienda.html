@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda | Crumbl</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      padding-top: 70px;
+    }
+    .card-img-top {
+      height: 220px;
+      object-fit: cover;
+    }
+    .card-body {
+      display: flex;
+      flex-direction: column;
+    }
+    .card-body .btn {
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Crumbl</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link active" href="tienda.html">Tienda</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" id="navbarMas" role="button" data-bs-toggle="dropdown">Más</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+            <li><a class="dropdown-item active" href="noticias.html">Noticias</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+
+  <ul class="nav nav-tabs mt-3">
+    <li class="nav-item">
+      <a class="nav-link active" data-bs-toggle="tab" href="#clasicas">Clásicas</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" data-bs-toggle="tab" href="#especiales">Especiales</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" data-bs-toggle="tab" href="#sinGluten">Sin Gluten</a>
+    </li>
+  </ul>
+
+  <div class="tab-content mt-4">
+
+    <!-- Clásicas -->
+    <div class="tab-pane fade show active" id="clasicas">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/MOONBEAM ICE CREAM crumbl cookie.jpeg" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Chocolate Chip</h5>
+              <p class="card-text">¡La favorita de todos! Galleta suave con trozos de chocolate.</p>
+              <button class="btn btn-success" data-bs-toggle="tooltip" title="Agregar Chocolate Chip al carrito">Comprar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/0fe44d8ef2c7605ed7116485d229613c.jpg" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Sugar Cookie</h5>
+              <p class="card-text">Sencilla pero deliciosa, cubierta con azúcar fina.</p>
+              <button class="btn btn-success" data-bs-toggle="tooltip" title="Agregar Sugar Cookie al carrito">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Especiales -->
+    <div class="tab-pane fade" id="especiales">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/0fe44d8ef2c7605ed7116485d229613c.jpg" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Milky Way</h5>
+              <p class="card-text">Galleta suave rellena de caramelo y trozos de chocolate.</p>
+              <button class="btn btn-warning" data-bs-toggle="tooltip" title="Agregar Milky Way al carrito">Comprar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/468fdf13721dbe3e116ff7dc647d8a85.jpg" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Peanut Butter</h5>
+              <p class="card-text">Deliciosa galleta con mantequilla de maní y trozos de nuez.</p>
+              <button class="btn btn-warning" data-bs-toggle="tooltip" title="Agregar Peanut Butter al carrito">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sin Gluten -->
+    <div class="tab-pane fade" id="sinGluten">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/6127fbf667cb65a3377693221716c2fe.jpg" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Chocolate Chip Sin Gluten</h5>
+              <p class="card-text">Versión sin gluten de nuestra famosa Chocolate Chip.</p>
+              <button class="btn btn-info" data-bs-toggle="tooltip" title="Agregar Chocolate Chip Sin Gluten al carrito">Comprar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/b2c22a6ee84eb251ae5b0d82b6e82221.jpg" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Sugar Cookie Sin Gluten</h5>
+              <p class="card-text">Sencilla y deliciosa, sin gluten, cubierta con azúcar fina.</p>
+              <button class="btn btn-info" data-bs-toggle="tooltip" title="Agregar Sugar Cookie Sin Gluten al carrito">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer class="bg-dark text-white py-3">
+  <div class="container d-flex justify-content-between align-items-center">
+    <span class="small">© 2025 Crumbl Cookies</span>
+    <div class="d-flex align-items-center">
+      <a href="https://www.tiktok.com/@crumblcookies" target="_blank" class="text-white me-3" data-bs-toggle="tooltip" title="TikTok">
+        <i class="bi bi-tiktok fs-5"></i>
+      </a>
+      <a href="https://www.instagram.com/crumblcookies" target="_blank" class="text-white me-3" data-bs-toggle="tooltip" title="Instagram">
+        <i class="bi bi-instagram fs-5"></i>
+      </a>
+      <a href="https://www.youtube.com/@CrumblCookies" target="_blank" class="text-white" data-bs-toggle="tooltip" title="YouTube">
+        <i class="bi bi-youtube fs-5"></i>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Activar todos los tooltips
+  const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+  tooltipTriggerList.forEach(tooltipTriggerEl => {
+    new bootstrap.Tooltip(tooltipTriggerEl);
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nosotros | Crumbl Cookies</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#menu">
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Crumbl Cookies</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link active" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle"
+             href="#"
+             id="navbarMas"
+             role="button"
+             data-bs-toggle="dropdown">
+            Más
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+            <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<section class="container mt-5 pt-5">
+  <h2 class="mb-4 text-center">Sobre Nosotros</h2>
+
+  <div class="row">
+    <div class="col-md-3">
+      <div class="list-group">
+        <button class="list-group-item list-group-item-action"
+                data-bs-toggle="collapse"
+                data-bs-target="#contenidoMision">
+          <i class="bi bi-bullseye me-2"></i> Misión
+        </button>
+
+        <button class="list-group-item list-group-item-action"
+                data-bs-toggle="collapse"
+                data-bs-target="#contenidoVision">
+          <i class="bi bi-eye me-2"></i> Visión
+        </button>
+      </div>
+    </div>
+
+    <div class="col-md-6 offset-md-1">
+      <div id="contenidoMision" class="collapse">
+        <div class="card shadow p-4 text-center mb-3">
+          <h3>Nuestra Misión</h3>
+          <p>
+            Crear momentos dulces mediante cookies artesanales de alta calidad,
+            ofreciendo sabores innovadores y una experiencia memorable.
+          </p>
+        </div>
+      </div>
+
+      <div id="contenidoVision" class="collapse">
+        <div class="card shadow p-4 text-center">
+          <h3>Nuestra Visión</h3>
+          <p>
+            Ser la marca líder en cookies artesanales, reconocida por su creatividad
+            y compromiso con el cliente.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="container my-5">
+  <h2 class="text-center mb-4">¿Qué es Bootstrap?</h2>
+
+  <div class="text-center mb-3">
+    <button class="btn btn-outline-primary"
+            data-bs-toggle="collapse"
+            data-bs-target="#infoBootstrap">
+      Mostrar información
+    </button>
+  </div>
+
+  <div id="infoBootstrap" class="collapse">
+    <div class="card p-4 shadow text-center mx-auto" style="max-width: 800px;">
+      <p>
+        Bootstrap es un framework front-end que permite crear sitios web
+        responsivos mediante componentes reutilizables y estilos predefinidos.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<section class="container my-5">
+  <h2 class="text-center mb-4">¿Qué es un Grid System?</h2>
+
+  <div class="text-center mb-3">
+    <button class="btn btn-outline-success"
+            data-bs-toggle="collapse"
+            data-bs-target="#infoGrid">
+      Mostrar información
+    </button>
+  </div>
+
+  <div id="infoGrid" class="collapse">
+    <div class="card p-4 shadow text-center mx-auto" style="max-width: 800px;">
+      <p>
+        El Grid System organiza el contenido en filas y columnas.
+        Bootstrap utiliza un sistema de 12 columnas adaptable a cualquier pantalla.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<footer class="bg-dark text-white py-3">
+  <div class="container d-flex justify-content-between align-items-center">
+    <span class="small">© 2025 Crumbl Cookies</span>
+
+    <div class="d-flex align-items-center">
+      <a href="https://www.tiktok.com/@crumblcookies"
+         target="_blank"
+         class="text-white me-3"
+         data-bs-toggle="tooltip"
+         title="TikTok">
+        <i class="bi bi-tiktok fs-5"></i>
+      </a>
+
+      <a href="https://www.instagram.com/crumblcookies"
+         target="_blank"
+         class="text-white me-3"
+         data-bs-toggle="tooltip"
+         title="Instagram">
+        <i class="bi bi-instagram fs-5"></i>
+      </a>
+
+      <a href="https://www.youtube.com/@CrumblCookies"
+         target="_blank"
+         class="text-white"
+         data-bs-toggle="tooltip"
+         title="YouTube">
+        <i class="bi bi-youtube fs-5"></i>
+      </a>
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
